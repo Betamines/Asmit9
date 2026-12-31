@@ -1,0 +1,6 @@
+{
+  "name": "ASMIT",
+  "description": "Advanced personal security and authorized recording vault with biometric/pattern lock, segmented 480p H.264/AAC capture, lossless video editing, and Vivo T3 Pro 5G optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ASMIT</string>
+    <string name="app_tagline">Personal Security &amp; Privacy</string>
+    <string name="notif_channel_recording_name">Security Recording</string>
+    <string name="notif_channel_recording_desc">Active authorized camera, screen, or audio recording notifications</string>
+    <string name="notif_channel_security_name">Security Events</string>
+    <string name="notif_channel_security_desc">Important recording segment limits and thermal/storage notices</string>
+    <string name="notif_recording_title">ASMIT Recording Active</string>
+    <string name="notif_recording_stop">Stop</string>
+    <string name="notif_recording_pause">Pause</string>
+    <string name="notif_recording_resume">Resume</string>
+    <string name="biometric_title">Unlock ASMIT</string>
+    <string name="biometric_subtitle">Verify your identity to access your private security vault</string>
+    <string name="biometric_description">Biometric verification grants authorized access without triggering a recording session.</string>
+    <string name="biometric_negative">Use Pattern</string>
+</resources>
