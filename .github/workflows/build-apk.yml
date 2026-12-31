@@ -22,8 +22,9 @@ jobs:
 
       - name: Set up Android SDK licenses
         run: |
-          if [ -n "$ANDROID_HOME" ] && [ -x "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" ]; then
-            yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null || true
+          SDK_MGR="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          if [ -n "$ANDROID_HOME" ] && [ -x "$SDK_MGR" ]; then
+            printf 'y\ny\ny\ny\ny\ny\ny\ny\ny\ny\n' | "$SDK_MGR" --licenses >/dev/null 2>&1 || true
           fi
 
       - name: Prepare debug.keystore for debugConfig signing
